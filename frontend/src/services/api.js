@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const apiInstance = axios.create({
-  baseURL: 'https://tasknova-7qz0.onrender.com/api',
+  baseURL: '/api',
   headers: {
     'Content-Type': 'application/json'
   }
